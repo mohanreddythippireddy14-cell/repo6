@@ -148,7 +148,7 @@ function dialogs() {
     ]
       .map((t, i) => b("0" + (i + 1) + "　" + t, "chapter(" + i + ")"))
       .join("") +
-    '</dialog><dialog id="options">' +
+    '<div class="cogait-links" role="navigation" aria-label="Explore CogAIt"><a href="https://mohanreddythippireddy14-cell.github.io/cogait-institutional-website/">CogAIt home</a><a href="https://mohanreddythippireddy14-cell.github.io/cogait-from-teaching-to-thinking/">From Teaching to Thinking</a><a href="https://mohanreddythippireddy14-cell.github.io/mind-and-machine/">Mind &amp; Machine</a><a href="https://mohanreddythippireddy14-cell.github.io/who-is-really-in-control/">Who Is Really in Control?</a><a href="mailto:iib2025042@iiita.ac.in">Email CogAIt</a></div></dialog><dialog id="options">' +
     b("×", "$('options').close()", "close") +
     "<h2>Simulation menu</h2>" +
     b(

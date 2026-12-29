@@ -766,6 +766,10 @@ body[data-locked="true"] #resumeGuide {
     max-height: 220px;
   }
 }
+
+.cogait-links{display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px;margin:18px 0 8px;padding-top:12px;border-top:1px solid #85899b55}
+.cogait-links a{display:inline-block;font:600 14px/1.5 system-ui,sans-serif;color:inherit;text-decoration:underline;text-underline-offset:4px;padding:8px 0}
+.cogait-links a:hover{text-decoration-thickness:2px}
 </style><div id="root"></div><div id="toast" role="status"></div>
 <script>const logo =
   '<svg width="45" height="43" viewBox="0 0 48 46" fill="#087952"><path d="M1 15Q15 15 23 27V40Q15 32 1 33ZM47 15Q33 15 25 27V40Q33 32 47 33ZM1 36Q15 35 23 43V46Q14 38 1 39ZM47 36Q33 35 25 43V46Q34 38 47 39Z"/><path fill="#50ae6b" d="M8 3Q24 5 23 21Q10 18 8 3ZM39 0Q39 14 26 20Q24 5 39 0Z"/></svg>';
@@ -917,7 +921,7 @@ function dialogs() {
     ]
       .map((t, i) => b("0" + (i + 1) + "　" + t, "chapter(" + i + ")"))
       .join("") +
-    '</dialog><dialog id="options">' +
+    '<div class="cogait-links" role="navigation" aria-label="Explore CogAIt"><a href="https://mohanreddythippireddy14-cell.github.io/cogait-institutional-website/">CogAIt home</a><a href="https://mohanreddythippireddy14-cell.github.io/cogait-from-teaching-to-thinking/">From Teaching to Thinking</a><a href="https://mohanreddythippireddy14-cell.github.io/mind-and-machine/">Mind &amp; Machine</a><a href="https://mohanreddythippireddy14-cell.github.io/who-is-really-in-control/">Who Is Really in Control?</a><a href="mailto:iib2025042@iiita.ac.in">Email CogAIt</a></div></dialog><dialog id="options">' +
     b("×", "$('options').close()", "close") +
     "<h2>Simulation menu</h2>" +
     b(
